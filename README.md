@@ -34,6 +34,7 @@ If the domain changes, update the absolute URLs in `sitemap.xml`, `robots.txt`, 
 - `app-ads.txt` must be reachable at `https://<your-domain>/app-ads.txt`, and that domain must match the developer
   website declared on Google Play.
 - Privacy Policy URL to declare on Google Play: `https://<your-domain>/policies.html`.
+- Data deletion URL to declare on Google Play: `https://<your-domain>/policies.html#delete-data`.
 
 ## Local preview
 
